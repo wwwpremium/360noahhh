@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>360 Noa Kuaför Men/Women Taksim | Premium Kuaför Sitesi</title>
+  <meta name="description" content="360 Noa Kuaför Men/Women Taksim için premium web sitesi. Saç boyama, keratin, ombre, perma, makyaj ve profesyonel kuaför hizmetleri için hemen iletişime geçin." />
+  <meta name="keywords" content="360 Noa Kuaför, Taksim kuaför, Beyoğlu kuaför, saç boyama, keratin, ombre, perma, makyaj, men women kuaför" />
+  <meta name="theme-color" content="#0b0b12" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+  <style>
+    :root{
+      --bg:#07070b;
+      --bg2:#0f1018;
+      --card:rgba(255,255,255,.06);
+      --line:rgba(255,255,255,.10);
+      --text:#f5f2eb;
+      --muted:#c6c0b5;
+      --gold:#d4a85f;
+      --gold2:#f0c47a;
+      --violet:#7b61ff;
+      --rose:#ff6fb7;
+      --shadow:0 18px 60px rgba(0,0,0,.35);
+      --radius:22px;
+      --radius-lg:30px;
+      --container:1240px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:'Inter',sans-serif;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(123,97,255,.14), transparent 32%),
+        radial-gradient(circle at 85% 15%, rgba(255,111,183,.10), transparent 28%),
+        radial-gradient(circle at 50% 80%, rgba(212,168,95,.08), transparent 34%),
+        linear-gradient(180deg,#05060a 0%,#090a10 35%,#0c0c12 100%);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background:
+        linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
+      background-size:40px 40px;
+      mask-image:linear-gradient(to bottom, rgba(0,0,0,.35), transparent 70%);
+      pointer-events:none;
+      z-index:0;
+    }
+
+    a{text-decoration:none;color:inherit}
+    img,video{display:block;max-width:100%}
+    .container{width:min(var(--container),calc(100% - 32px));margin:auto;position:relative;z-index:2}
+    .section{padding:96px 0}
+    .section-head{
+      display:flex;
+      align-items:end;
+      justify-content:space-between;
+      gap:20px;
+      margin-bottom:34px;
+      flex-wrap:wrap;
+    }
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:10px 14px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.04);
+      border-radius:999px;
+      color:var(--gold2);
+      font-size:13px;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      backdrop-filter:blur(12px);
+      box-shadow:var(--shadow);
+    }
+    h1,h2,h3,.brand{
+      font-family:'Playfair Display',serif;
+      letter-spacing:.02em;
+    }
+    h2{
+      font-size:clamp(2rem,4vw,3.4rem);
+      line-height:1.05;
+      text-shadow:0 0 18px rgba(212,168,95,.10);
+    }
+    .section-sub{
+      max-width:700px;
+      color:var(--muted);
+      line-height:1.8;
+      font-size:1.02rem;
+    }
+
+    .glass{
+      background:linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.09);
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(14px);
+    }
+
+    .navbar{
+      position:sticky;
+      top:0;
+      z-index:50;
+      padding:14px 0;
+      background:linear-gradient(180deg, rgba(6,6,10,.88), rgba(6,6,10,.55));
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+
+    .nav-wrap{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      min-width:0;
+    }
+
+    .logo-mark{
+      width:50px;
+      height:50px;
+      border-radius:16px;
+      position:relative;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.12);
+      background:
+        radial-gradient(circle at 30% 30%, rgba(255,255,255,.28), transparent 32%),
+        linear-gradient(135deg, rgba(212,168,95,.85), rgba(123,97,255,.55), rgba(255,111,183,.55));
+      box-shadow:0 10px 35px rgba(123,97,255,.25), inset 0 1px 1px rgba(255,255,255,.25);
+    }
+
+    .logo-mark::after{
+      content:"";
+      position:absolute;
+      inset:-30%;
+      background:conic-gradient(from 0deg, transparent, rgba(255,255,255,.2), transparent 30%);
+      animation:spin 5s linear infinite;
+    }
+
+    .brand{
+      font-size:1.15rem;
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+
+    .brand small{
+      display:block;
+      font-family:'Inter',sans-serif;
+      color:var(--muted);
+      font-size:.72rem;
+      margin-top:2px;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+
+    .nav-links a{
+      padding:11px 16px;
+      border-radius:999px;
+      color:#f7f1e8;
+      font-size:.96rem;
+      transition:.28s ease;
+      border:1px solid transparent;
+    }
+
+    .nav-links a:hover{
+      background:rgba(255,255,255,.06);
+      border-color:rgba(255,255,255,.08);
+      transform:translateY(-2px);
+    }
+
+    .nav-cta{
+      padding:12px 18px !important;
+      background:linear-gradient(135deg, rgba(212,168,95,.24), rgba(255,111,183,.15));
+      border:1px solid rgba(212,168,95,.28) !important;
+      box-shadow:0 10px 25px rgba(212,168,95,.12);
+    }
+
+    .hero{
+      position:relative;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      padding:72px 0 40px;
+      overflow:hidden;
+      isolation:isolate;
+    }
+
+    .hero-bg{
+      position:absolute;
+      inset:0;
+      z-index:0;
+      overflow:hidden;
+    }
+
+    .orb{
+      position:absolute;
+      border-radius:999px;
+      filter:blur(10px);
+      opacity:.7;
+      mix-blend-mode:screen;
+      animation:float 12s ease-in-out infinite;
+    }
+
+    .orb.one{
+      width:380px;height:380px;
+      left:-60px;top:8%;
+      background:radial-gradient(circle, rgba(123,97,255,.9), rgba(123,97,255,0) 65%);
+      animation-delay:0s;
+    }
+
+    .orb.two{
+      width:440px;height:440px;
+      right:-120px;top:14%;
+      background:radial-gradient(circle, rgba(255,111,183,.8), rgba(255,111,183,0) 65%);
+      animation-delay:-2s;
+    }
+
+    .orb.three{
+      width:420px;height:420px;
+      left:24%;bottom:-120px;
+      background:radial-gradient(circle, rgba(212,168,95,.8), rgba(212,168,95,0) 65%);
+      animation-delay:-4s;
+    }
+
+    .wave{
+      position:absolute;
+      inset:auto -10% -18% -10%;
+      height:420px;
+      background:
+        radial-gradient(ellipse at center, rgba(255,255,255,.09) 0%, transparent 56%),
+        linear-gradient(90deg, rgba(123,97,255,.10), rgba(212,168,95,.10), rgba(255,111,183,.08));
+      filter:blur(42px);
+      transform:rotate(-7deg);
+      animation:pulse 8s ease-in-out infinite;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:28px;
+      align-items:center;
+      position:relative;
+      z-index:2;
+    }
+
+    .hero-copy{
+      padding:40px 0;
+    }
+
+    .hero-rating{
+      display:inline-flex;
+      align-items:center;
+      gap:12px;
+      padding:11px 16px;
+      border-radius:999px;
+      margin-bottom:22px;
+      font-size:.95rem;
+      color:#fff1d8;
+    }
+
+    .stars{
+      color:#ffd36d;
+      letter-spacing:2px;
+      text-shadow:0 0 18px rgba(255,211,109,.28);
+    }
+
+    .hero h1{
+      font-size:clamp(3rem,7vw,6.2rem);
+      line-height:.95;
+      margin-bottom:18px;
+      max-width:900px;
+      text-shadow:
+        0 0 24px rgba(255,255,255,.06),
+        0 0 45px rgba(212,168,95,.12);
+    }
+
+    .hero h1 .accent{
+      background:linear-gradient(135deg,#fff8ee 0%,#e4c08d 40%,#f5e0b8 70%,#ffffff 100%);
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+
+    .hero p{
+      font-size:1.05rem;
+      max-width:700px;
+      line-height:1.85;
+      color:var(--muted);
+      margin-bottom:30px;
+    }
+
+    .hero-actions{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      margin-bottom:26px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      min-height:56px;
+      padding:0 22px;
+      border-radius:16px;
+      font-weight:700;
+      transition:.28s ease;
+      border:1px solid rgba(255,255,255,.09);
+      cursor:pointer;
+    }
+
+    .btn:hover{
+      transform:translateY(-3px);
+      box-shadow:0 16px 32px rgba(0,0,0,.25);
+    }
+
+    .btn-primary{
+      background:linear-gradient(135deg, #c9974c, #f0c47a);
+      color:#1a1308;
+      border-color:rgba(255,255,255,.18);
+    }
+
+    .btn-dark{
+      background:rgba(255,255,255,.06);
+      color:#fff;
+      backdrop-filter:blur(12px);
+    }
+
+    .hero-meta{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+    }
+
+    .meta-chip{
+      padding:13px 16px;
+      border-radius:16px;
+      color:#e9decf;
+      font-size:.96rem;
+    }
+
+    .hero-card{
+      padding:26px;
+      border-radius:28px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero-card::before{
+      content:"";
+      position:absolute;
+      inset:-1px;
+      background:linear-gradient(135deg, rgba(212,168,95,.35), rgba(123,97,255,.20), rgba(255,111,183,.18));
+      border-radius:inherit;
+      z-index:-1;
+      opacity:.65;
+      filter:blur(22px);
+    }
+
+    .hero-panel{
+      border-radius:24px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.08);
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.03)),
+        radial-gradient(circle at top right, rgba(212,168,95,.12), transparent 30%);
+    }
+
+    .hero-panel-top{
+      padding:22px 22px 16px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:16px;
+      border-bottom:1px solid rgba(255,255,255,.07);
+    }
+
+    .hero-panel-top h3{
+      font-size:1.4rem;
+    }
+
+    .hero-panel-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:14px;
+      padding:18px;
+    }
+
+    .mini-card{
+      padding:18px;
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,.08);
+      background:rgba(255,255,255,.04);
+    }
+
+    .mini-card i{
+      font-size:1.2rem;
+      color:var(--gold2);
+      margin-bottom:12px;
+    }
+
+    .mini-card strong{
+      display:block;
+      margin-bottom:8px;
+      font-size:1rem;
+    }
+
+    .mini-card span{
+      color:var(--muted);
+      line-height:1.6;
+      font-size:.94rem;
+    }
+
+    .services-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+    }
+
+    .service-card{
+      position:relative;
+      padding:24px;
+      border-radius:24px;
+      overflow:hidden;
+      transition:.35s ease;
+    }
+
+    .service-card::before{
+      content:"";
+      position:absolute;
+      inset:-20% auto auto -20%;
+      width:120px;height:120px;
+      border-radius:999px;
+      background:radial-gradient(circle, rgba(212,168,95,.18), transparent 70%);
+      transition:.35s ease;
+    }
+
+    .service-card:hover{
+      transform:translateY(-8px);
+      border-color:rgba(212,168,95,.25);
+      box-shadow:0 20px 40px rgba(0,0,0,.26);
+    }
+
+    .service-card:hover::before{
+      transform:scale(1.4);
+    }
+
+    .service-icon{
+      width:58px;height:58px;
+      display:grid;
+      place-items:center;
+      border-radius:18px;
+      background:linear-gradient(135deg, rgba(212,168,95,.18), rgba(255,255,255,.06));
+      border:1px solid rgba(255,255,255,.09);
+      margin-bottom:16px;
+      font-size:1.25rem;
+      color:var(--gold2);
+      box-shadow:0 8px 25px rgba(212,168,95,.08);
+    }
+
+    .service-card h3{
+      font-size:1.35rem;
+      margin-bottom:10px;
+    }
+
+    .service-card p{
+      color:var(--muted);
+      line-height:1.75;
+      font-size:.96rem;
+    }
+
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:14px;
+    }
+
+    .gallery-item{
+      position:relative;
+      aspect-ratio:1/1.12;
+      overflow:hidden;
+      border-radius:22px;
+      border:1px solid rgba(255,255,255,.08);
+      background:rgba(255,255,255,.04);
+    }
+
+    .gallery-item img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .5s ease;
+    }
+
+    .gallery-item::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(to top, rgba(8,8,12,.55), transparent 45%);
+      opacity:0;
+      transition:.3s ease;
+    }
+
+    .gallery-item:hover img{transform:scale(1.08)}
+    .gallery-item:hover::after{opacity:1}
+
+    .video-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+    }
+
+    .video-card{
+      overflow:hidden;
+      border-radius:24px;
+      border:1px solid rgba(255,255,255,.08);
+      background:rgba(255,255,255,.04);
+    }
+
+    .video-card video{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      aspect-ratio:9/13;
+      background:#000;
+    }
+
+    .reviews-wrap{
+      position:relative;
+      overflow:hidden;
+    }
+
+    .reviews-track{
+      display:flex;
+      gap:18px;
+      transition:transform .6s ease;
+      will-change:transform;
+    }
+
+    .review-card{
+      min-width:calc(33.333% - 12px);
+      padding:24px;
+      border-radius:24px;
+      flex:0 0 calc(33.333% - 12px);
+    }
+
+    .review-top{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      margin-bottom:16px;
+    }
+
+    .review-name{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .avatar{
+      width:46px;height:46px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg, rgba(212,168,95,.35), rgba(123,97,255,.35));
+      font-weight:800;
+      color:#fff;
+      border:1px solid rgba(255,255,255,.08);
+    }
+
+    .review-card p{
+      color:var(--muted);
+      line-height:1.8;
+      font-size:.97rem;
+      min-height:124px;
+    }
+
+    .slider-controls{
+      display:flex;
+      gap:10px;
+      margin-top:18px;
+      justify-content:flex-end;
+    }
+
+    .slider-btn{
+      width:46px;height:46px;
+      border-radius:50%;
+      border:1px solid rgba(255,255,255,.10);
+      background:rgba(255,255,255,.05);
+      color:#fff;
+      cursor:pointer;
+      transition:.25s ease;
+    }
+
+    .slider-btn:hover{
+      transform:translateY(-2px);
+      background:rgba(255,255,255,.08);
+    }
+
+    .info-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:20px;
+    }
+
+    .contact-card,
+    .hours-card,
+    .map-card{
+      padding:26px;
+      border-radius:28px;
+    }
+
+    .contact-list{
+      display:grid;
+      gap:14px;
+      margin-top:18px;
+    }
+
+    .contact-item{
+      display:flex;
+      align-items:flex-start;
+      gap:14px;
+      padding:16px;
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,.07);
+      background:rgba(255,255,255,.035);
+    }
+
+    .contact-item i{
+      width:42px;height:42px;
+      display:grid;
+      place-items:center;
+      border-radius:14px;
+      color:var(--gold2);
+      background:rgba(212,168,95,.12);
+      flex-shrink:0;
+    }
+
+    .contact-item span{
+      display:block;
+      color:var(--muted);
+      line-height:1.7;
+    }
+
+    .hours-list{
+      display:grid;
+      gap:12px;
+      margin-top:16px;
+    }
+
+    .hours-row{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      padding:14px 16px;
+      border-radius:16px;
+      background:rgba(255,255,255,.035);
+      border:1px solid rgba(255,255,255,.07);
+    }
+
+    .hours-row span:last-child{
+      color:#f5e2bc;
+      font-weight:600;
+    }
+
+    .map-card iframe{
+      width:100%;
+      height:460px;
+      border:0;
+      border-radius:22px;
+      filter:saturate(1.05) contrast(1.02);
+    }
+
+    .footer{
+      border-top:1px solid rgba(255,255,255,.07);
+      background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      padding:34px 0 24px;
+      margin-top:40px;
+    }
+
+    .footer-grid{
+      display:grid;
+      grid-template-columns:1.15fr .85fr .85fr;
+      gap:24px;
+      align-items:start;
+    }
+
+    .footer p{
+      color:var(--muted);
+      line-height:1.8;
+      margin-top:12px;
+    }
+
+    .footer h4{
+      margin-bottom:14px;
+      font-size:1.1rem;
+    }
+
+    .footer-links{
+      display:grid;
+      gap:10px;
+    }
+
+    .footer-links a{
+      color:var(--muted);
+      transition:.25s ease;
+    }
+
+    .footer-links a:hover{
+      color:#fff;
+      transform:translateX(2px);
+    }
+
+    .socials{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:14px;
+    }
+
+    .socials a{
+      width:46px;height:46px;
+      display:grid;
+      place-items:center;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.08);
+      background:rgba(255,255,255,.05);
+      transition:.28s ease;
+    }
+
+    .socials a:hover{
+      transform:translateY(-3px);
+      background:rgba(255,255,255,.08);
+      color:var(--gold2);
+    }
+
+    .copyright{
+      margin-top:24px;
+      padding-top:18px;
+      border-top:1px solid rgba(255,255,255,.06);
+      color:#b4ada2;
+      font-size:.92rem;
+      text-align:center;
+    }
+
+    .float-actions{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      z-index:60;
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+
+    .float-btn{
+      width:58px;height:58px;
+      display:grid;
+      place-items:center;
+      border-radius:18px;
+      color:#fff;
+      font-size:1.15rem;
+      box-shadow:0 18px 30px rgba(0,0,0,.28);
+      transition:.25s ease;
+      border:1px solid rgba(255,255,255,.12);
+      backdrop-filter:blur(12px);
+    }
+
+    .float-btn:hover{transform:translateY(-4px) scale(1.04)}
+    .float-whatsapp{background:linear-gradient(135deg,#1cb55c,#0b8f47)}
+    .float-call{background:linear-gradient(135deg,#d4a85f,#b98a3f)}
+    .float-instagram{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045)}
+
+    .reveal{
+      opacity:0;
+      transform:translateY(28px);
+      transition:opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.visible{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    .mobile-bar{
+      display:none;
+      position:fixed;
+      left:12px;
+      right:12px;
+      bottom:12px;
+      z-index:70;
+      padding:10px;
+      border-radius:20px;
+      background:rgba(8,8,12,.86);
+      border:1px solid rgba(255,255,255,.08);
+      backdrop-filter:blur(18px);
+      box-shadow:0 20px 35px rgba(0,0,0,.3);
+      grid-template-columns:repeat(3,1fr);
+      gap:10px;
+    }
+
+    .mobile-bar a{
+      min-height:52px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      border-radius:14px;
+      font-size:.93rem;
+      font-weight:700;
+    }
+
+    .mobile-whatsapp{background:linear-gradient(135deg,#1cb55c,#0b8f47)}
+    .mobile-call{background:linear-gradient(135deg,#d4a85f,#b98a3f);color:#1b1408}
+    .mobile-instagram{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045)}
+
+    @keyframes float{
+      0%,100%{transform:translateY(0) translateX(0) scale(1)}
+      25%{transform:translateY(-22px) translateX(10px) scale(1.04)}
+      50%{transform:translateY(10px) translateX(-12px) scale(.98)}
+      75%{transform:translateY(-12px) translateX(8px) scale(1.02)}
+    }
+
+    @keyframes spin{
+      to{transform:rotate(360deg)}
+    }
+
+    @keyframes pulse{
+      0%,100%{transform:rotate(-7deg) scale(1)}
+      50%{transform:rotate(-5deg) scale(1.07)}
+    }
+
+    @media (max-width:1100px){
+      .hero-grid,
+      .info-grid,
+      .footer-grid{
+        grid-template-columns:1fr;
+      }
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .gallery-grid{grid-template-columns:repeat(3,1fr)}
+      .video-grid{grid-template-columns:repeat(2,1fr)}
+      .review-card{
+        min-width:calc(50% - 9px);
+        flex-basis:calc(50% - 9px);
+      }
+    }
+
+    @media (max-width:760px){
+      .section{padding:78px 0}
+      .navbar{padding:10px 0}
+      .nav-wrap{align-items:flex-start;flex-direction:column}
+      .nav-links{width:100%;justify-content:flex-start;overflow:auto;flex-wrap:nowrap;padding-bottom:2px}
+      .hero{min-height:auto;padding-top:54px}
+      .hero-copy{padding-top:16px}
+      .hero-actions,
+      .hero-meta{flex-direction:column;align-items:stretch}
+      .btn{width:100%}
+      .services-grid,
+      .gallery-grid,
+      .video-grid{grid-template-columns:1fr}
+      .review-card{
+        min-width:100%;
+        flex-basis:100%;
+      }
+      .hero-panel-grid{grid-template-columns:1fr}
+      .map-card iframe{height:340px}
+      .float-actions{display:none}
+      .mobile-bar{display:grid}
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-wrap">
+      <a href="#anasayfa" class="logo">
+        <div class="logo-mark"></div>
+        <div class="brand">
+          360 Noa Kuaför
+          <small>Men Women Taksim</small>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a href="#anasayfa">Anasayfa</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#yorumlar">Yorumlar</a>
+        <a href="#iletisim">İletişim</a>
+        <a class="nav-cta" href="https://wa.me/905413485339" target="_blank">Randevu Al</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="anasayfa">
+    <div class="hero-bg">
+      <div class="orb one"></div>
+      <div class="orb two"></div>
+      <div class="orb three"></div>
+      <div class="wave"></div>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <div class="hero-rating glass">
+          <span class="stars">★★★★★</span>
+          <span>5.0 puan · 226 değerlendirme · Taksim premium salon deneyimi</span>
+        </div>
+
+        <h1>
+          <span class="accent">360 Noa</span><br>
+          Men/Women Kuaför
+        </h1>
+
+        <p>
+          Taksimde modern stil lüks atmosfer ve profesyonel dokunuşu bir araya getiren premium kuaför deneyimi
+          saç boyama ombre keratin perma makyaj ve kişiye özel bakım hizmetleriyle seni en iyi haline taşıyoruz
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/905413485339" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+            WhatsApp Randevu
+          </a>
+          <a class="btn btn-dark" href="tel:+905413485339">
+            <i class="fa-solid fa-phone"></i>
+            Hemen Ara
+          </a>
+          <a class="btn btn-dark" href="https://www.instagram.com/360.noa.kuafor/" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+            Instagram
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="meta-chip glass"><i class="fa-solid fa-location-dot"></i> Beyoğlu İstanbul</div>
+          <div class="meta-chip glass"><i class="fa-regular fa-clock"></i> 09:00 - 23:00</div>
+          <div class="meta-chip glass"><i class="fa-solid fa-scissors"></i> Men Women Hizmetleri</div>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="hero-panel glass">
+          <div class="hero-panel-top">
+            <div>
+              <h3>Bugün stilini yenile</h3>
+              <p style="color:var(--muted);margin-top:6px">Kaliteli hizmet modern görünüm premium detay</p>
+            </div>
+            <div class="eyebrow">Luxury Vibe</div>
+          </div>
+
+          <div class="hero-panel-grid">
+            <div class="mini-card">
+              <i class="fa-solid fa-palette"></i>
+              <strong>Saç Boyama</strong>
+              <span>Canlı renk geçişleri ve profesyonel ton uyumu ile güçlü görünüm</span>
+            </div>
+            <div class="mini-card">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <strong>Ombre</strong>
+              <span>Modern ışıltı doğal akış ve premium saç geçişleri</span>
+            </div>
+            <div class="mini-card">
+              <i class="fa-solid fa-spa"></i>
+              <strong>Keratin</strong>
+              <span>Yumuşak parlak ve bakımlı saçlar için derin bakım etkisi</span>
+            </div>
+            <div class="mini-card">
+              <i class="fa-solid fa-star"></i>
+              <strong>5.0 Puan</strong>
+              <span>Müşteri memnuniyeti ve güçlü salon deneyimi ile güven veren kalite</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" id="hizmetler">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Hizmetlerimiz</div>
+          <h2>Tarzına yakışan profesyonel dokunuşlar</h2>
+        </div>
+        <p class="section-sub">
+          Güzelliği öne çıkaran uygulamalar modern teknikler ve premium salon atmosferiyle saçından genel görünümüne kadar güçlü bir dönüşüm sağlıyoruz
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card glass reveal">
+          <div class="service-icon"><i class="fa-solid fa-fill-drip"></i></div>
+          <h3>Saç Boyama</h3>
+          <p>Yüz hatlarına cilt tonuna ve tarzına uygun profesyonel renk uygulamaları ile dikkat çeken sonuçlar</p>
+        </article>
+
+        <article class="service-card glass reveal">
+          <div class="service-icon"><i class="fa-solid fa-scissors"></i></div>
+          <h3>Kuaförlük</h3>
+          <p>Günlük kullanıma uygun ya da özel günlerde fark yaratan kesim şekillendirme ve bakım dokunuşları</p>
+        </article>
+
+        <article class="service-card glass reveal">
+          <div class="service-icon"><i class="fa-solid fa-water"></i></div>
+          <h3>Kıvırcık Saç</h3>
+          <p>Kıvırcık saç yapısına özel doğru formu koruyan hacmi dengeleyen ve canlı görünüm sağlayan işlemler</p>
+        </article>
+
+        <article class="service-card glass reveal">
+          <div class="service-icon"><i class="fa-solid fa-spa"></i></div>
+          <h3>Keratin Tedavileri</h3>
+          <p>Yıpranmış saçları onarmaya yardımcı parlaklık ve ipeksi doku hissi kazandıran yoğun bakım uygulaması</p>
+        </article>
+
+        <article class="service-card glass reveal">
+          <div class="service-icon"><i class="fa-solid fa-brush"></i></div>
+          <h3>Makyaj Hizmetleri</h3>
+          <p>Doğal ışıltıdan iddialı gece stiline kadar profesyonel makyaj uygulamaları ile güçlü görünüm</p>
+        </article>
+
+        <article class="service-card glass reveal">
+          <div class="service-icon"><i class="fa-solid fa-sun"></i></div>
+          <h3>Ombre Saç Rengi</h3>
+          <p>Saçta boyut derinlik ve modern geçiş etkisi oluşturan sofistike ombre uygulamaları</p>
+        </article>
+
+        <article class="service-card glass reveal">
+          <div class="service-icon"><i class="fa-solid fa-wind"></i></div>
+          <h3>Perma</h3>
+          <p>Doğru hacim kontrollü doku ve kalıcı hareket için profesyonel perma teknikleri</p>
+        </article>
+
+        <article class="service-card glass reveal">
+          <div class="service-icon"><i class="fa-solid fa-crown"></i></div>
+          <h3>Premium Danışmanlık</h3>
+          <p>Yüz tipine saç yapısına ve kişisel tarzına göre sana özel önerilerle en doğru görünüm planlaması</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="galeri">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Galeri</div>
+          <h2>Salonumuzdan premium kareler</h2>
+        </div>
+        <p class="section-sub">
+          Aşağıdaki alan img klasöründeki görselleri otomatik olarak yükler dosya isimlerini 1 jpg 2 jpg 3 jpg şeklinde devam ettirmen yeterli
+        </p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="videolar">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Video</div>
+          <h2>Hareketli salon deneyimi</h2>
+        </div>
+        <p class="section-sub">
+          video klasörüne 1 mp4 2 mp4 şeklinde videoları attığında bu alan otomatik yüklenir videolar sessiz başlar ve mobilde sorunsuz çalışır
+        </p>
+      </div>
+
+      <div class="video-grid" id="videoGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="yorumlar">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Yorumlar</div>
+          <h2>Müşteriler neden bizi tercih ediyor</h2>
+        </div>
+        <p class="section-sub">
+          Memnuniyet güven profesyonellik ve sonuç odaklı hizmet anlayışıyla salondan mutlu çıkan müşterilerimizin görüşleri
+        </p>
+      </div>
+
+      <div class="reviews-wrap reveal">
+        <div class="reviews-track" id="reviewsTrack">
+          <article class="review-card glass">
+            <div class="review-top">
+              <div class="review-name">
+                <div class="avatar">A</div>
+                <div>
+                  <strong>Ayşe</strong>
+                  <div class="stars">★★★★★</div>
+                </div>
+              </div>
+            </div>
+            <p>İlgi hizmet ve sonuç gerçekten çok iyiydi saç rengim tam istediğim gibi oldu salonun havası da baya premium hissettiriyor</p>
+          </article>
+
+          <article class="review-card glass">
+            <div class="review-top">
+              <div class="review-name">
+                <div class="avatar">M</div>
+                <div>
+                  <strong>Merve</strong>
+                  <div class="stars">★★★★★</div>
+                </div>
+              </div>
+            </div>
+            <p>Keratin işlemi sonrası saçlarım hem daha yumuşak hem de daha düzenli oldu çalışanlar çok ilgili ve ortam aşırı temiz</p>
+          </article>
+
+          <article class="review-card glass">
+            <div class="review-top">
+              <div class="review-name">
+                <div class="avatar">E</div>
+                <div>
+                  <strong>Elif</strong>
+                  <div class="stars">★★★★★</div>
+                </div>
+              </div>
+            </div>
+            <p>Ombre geçişleri çok doğal oldu yüzüme göre öneri yapmaları da ayrı güzel profesyonel bir ekip var içeride</p>
+          </article>
+
+          <article class="review-card glass">
+            <div class="review-top">
+              <div class="review-name">
+                <div class="avatar">S</div>
+                <div>
+                  <strong>Selin</strong>
+                  <div class="stars">★★★★★</div>
+                </div>
+              </div>
+            </div>
+            <p>Makyaj ve saç birlikte yaptırdım özel günüm için tam istediğim görünüm çıktı fotoğraflarda da aşırı iyi durdu</p>
+          </article>
+
+          <article class="review-card glass">
+            <div class="review-top">
+              <div class="review-name">
+                <div class="avatar">D</div>
+                <div>
+                  <strong>Deniz</strong>
+                  <div class="stars">★★★★★</div>
+                </div>
+              </div>
+            </div>
+            <p>Taksimde kaliteli bir salon arıyorsan gönül rahatlığıyla gidilir hizmet hızı ve iletişimleri baya başarılıydı</p>
+          </article>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevReview" aria-label="Önceki"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="slider-btn" id="nextReview" aria-label="Sonraki"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="iletisim">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">İletişim</div>
+          <h2>Bize ulaş hemen randevunu oluştur</h2>
+        </div>
+        <p class="section-sub">
+          Taksim 360 içerisindeki konumumuzda modern ve rahat salon atmosferiyle hizmet veriyoruz aramak mesaj atmak ya da konuma gelmek için aşağıdaki alanları kullan
+        </p>
+      </div>
+
+      <div class="info-grid">
+        <div class="reveal" style="display:grid;gap:20px">
+          <div class="contact-card glass">
+            <h3 style="font-size:1.6rem">İletişim Bilgileri</h3>
+            <div class="contact-list">
+              <a class="contact-item" href="tel:+905413485339">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <strong>Telefon</strong>
+                  <span>0541 348 53 39</span>
+                </div>
+              </a>
+
+              <a class="contact-item" href="https://wa.me/905413485339" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span>Hızlı randevu ve bilgi almak için direkt mesaj gönder</span>
+                </div>
+              </a>
+
+              <a class="contact-item" href="https://www.instagram.com/360.noa.kuafor/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+                <div>
+                  <strong>Instagram</strong>
+                  <span>@360.noa.kuafor</span>
+                </div>
+              </a>
+
+              <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <strong>Adres</strong>
+                  <span>Taksim 360 Çukur Tarlabaşı Blv Kat 1 Daire 11 34421 Beyoğlu İstanbul</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hours-card glass">
+            <h3 style="font-size:1.6rem">Çalışma Saatleri</h3>
+            <div class="hours-list">
+              <div class="hours-row"><span>Pazartesi</span><span>09:00 – 23:00</span></div>
+              <div class="hours-row"><span>Salı</span><span>09:00 – 23:00</span></div>
+              <div class="hours-row"><span>Çarşamba</span><span>09:00 – 23:00</span></div>
+              <div class="hours-row"><span>Perşembe</span><span>09:00 – 23:00</span></div>
+              <div class="hours-row"><span>Cuma</span><span>09:00 – 23:00</span></div>
+              <div class="hours-row"><span>Cumartesi</span><span>09:00 – 23:00</span></div>
+              <div class="hours-row"><span>Pazar</span><span>Kapalı</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-card glass reveal">
+          <iframe
+            title="360 Noa Kuaför Men Women Taksim Harita"
+            src="https://www.google.com/maps?q=Taksim%20360%20%C3%87ukur%20Tarlaba%C5%9F%C4%B1%20Blv%20Kat%201%20Daire%2011%2034421%20Beyo%C4%9Flu%20%C4%B0stanbul&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo">
+            <div class="logo-mark"></div>
+            <div class="brand">
+              360 Noa Kuaför
+              <small>Men Women Taksim</small>
+            </div>
+          </div>
+          <p>
+            Taksimde premium saç ve bakım deneyimi modern görünüm güçlü dokunuş ve yüksek müşteri memnuniyeti ile seni en iyi haline taşıyan salon deneyimi
+          </p>
+          <div class="socials">
+            <a href="https://www.instagram.com/360.noa.kuafor/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/905413485339" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="tel:+905413485339" aria-label="Telefon"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Hızlı Menü</h4>
+          <div class="footer-links">
+            <a href="#anasayfa">Anasayfa</a>
+            <a href="#hizmetler">Hizmetler</a>
+            <a href="#galeri">Galeri</a>
+            <a href="#yorumlar">Yorumlar</a>
+            <a href="#iletisim">İletişim</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Konum ve Saat</h4>
+          <div class="footer-links">
+            <a href="https://maps.google.com/?q=Taksim%20360%20%C3%87ukur%20Tarlaba%C5%9F%C4%B1%20Blv%20Kat%201%20Daire%2011%2034421%20Beyo%C4%9Flu%20%C4%B0stanbul" target="_blank">Beyoğlu İstanbul</a>
+            <a href="tel:+905413485339">0541 348 53 39</a>
+            <span style="color:var(--muted)">Pzt Cmt 09:00 – 23:00</span>
+            <span style="color:var(--muted)">Pazar Kapalı</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © 2026 360 Noa Kuaför Men Women Taksim Tüm hakları saklıdır
+      </div>
+    </div>
+  </footer>
+
+  <div class="float-actions">
+    <a class="float-btn float-whatsapp" href="https://wa.me/905413485339" target="_blank" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a class="float-btn float-call" href="tel:+905413485339" aria-label="Ara">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+    <a class="float-btn float-instagram" href="https://www.instagram.com/360.noa.kuafor/" target="_blank" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+  </div>
+
+  <div class="mobile-bar">
+    <a class="mobile-whatsapp" href="https://wa.me/905413485339" target="_blank">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+    <a class="mobile-call" href="tel:+905413485339">
+      <i class="fa-solid fa-phone"></i> Ara
+    </a>
+    <a class="mobile-instagram" href="https://www.instagram.com/360.noa.kuafor/" target="_blank">
+      <i class="fa-brands fa-instagram"></i> Instagram
+    </a>
+  </div>
+
+  <script>
+    // reveal animasyon
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },{threshold:.12});
+    revealEls.forEach(el=>revealObserver.observe(el));
+
+    // galeri otomatik yükleme
+    const galleryGrid = document.getElementById('galleryGrid');
+    const imgExtensions = ['jpg','jpeg','png','webp'];
+    let galleryLoaded = 0;
+
+    for(let i=1;i<=60;i++){
+      imgExtensions.forEach(ext=>{
+        const wrap = document.createElement('div');
+        wrap.className = 'gallery-item reveal';
+        const img = document.createElement('img');
+        img.loading = 'lazy';
+        img.alt = '360 Noa Kuaför galeri görseli ' + i;
+        img.src = `img/${i}.${ext}`;
+
+        img.onload = function(){
+          if(wrap.dataset.loaded) return;
+          wrap.dataset.loaded = '1';
+          wrap.appendChild(img);
+          galleryGrid.appendChild(wrap);
+          revealObserver.observe(wrap);
+          galleryLoaded++;
+        };
+
+        img.onerror = function(){};
+      });
+    }
+
+    setTimeout(()=>{
+      if(galleryLoaded === 0){
+        galleryGrid.innerHTML = `
+          <div class="glass" style="padding:28px;border-radius:24px;grid-column:1/-1;color:var(--muted);line-height:1.8">
+            img klasörüne görsellerini <strong style="color:#fff">1.jpg 2.jpg 3.jpg</strong> ya da <strong style="color:#fff">1.jpeg 2.png</strong> şeklinde at kanka bu alan otomatik dolacak
+          </div>
+        `;
+      }
+    },1400);
+
+    // video otomatik yükleme
+    const videoGrid = document.getElementById('videoGrid');
+    const videoExtensions = ['mp4','webm','mov'];
+    let videoLoaded = 0;
+
+    for(let i=1;i<=24;i++){
+      videoExtensions.forEach(ext=>{
+        const card = document.createElement('div');
+        card.className = 'video-card reveal';
+        const video = document.createElement('video');
+        video.src = `video/${i}.${ext}`;
+        video.autoplay = true;
+        video.loop = true;
+        video.muted = true;
+        video.playsInline = true;
+        video.setAttribute('webkit-playsinline','true');
+        video.preload = 'metadata';
+
+        video.onloadeddata = function(){
+          if(card.dataset.loaded) return;
+          card.dataset.loaded = '1';
+          card.appendChild(video);
+          videoGrid.appendChild(card);
+          revealObserver.observe(card);
+          videoLoaded++;
+        };
+
+        video.onerror = function(){};
+      });
+    }
+
+    setTimeout(()=>{
+      if(videoLoaded === 0){
+        videoGrid.innerHTML = `
+          <div class="glass" style="padding:28px;border-radius:24px;grid-column:1/-1;color:var(--muted);line-height:1.8">
+            video klasörüne videoları <strong style="color:#fff">1.mp4 2.mp4 3.mp4</strong> diye at bu alan otomatik gösterir
+          </div>
+        `;
+      }
+    },1800);
+
+    // yorum slider
+    const track = document.getElementById('reviewsTrack');
+    const prevBtn = document.getElementById('prevReview');
+    const nextBtn = document.getElementById('nextReview');
+    const cards = [...track.children];
+    let currentIndex = 0;
+
+    function cardsPerView(){
+      if(window.innerWidth <= 760) return 1;
+      if(window.innerWidth <= 1100) return 2;
+      return 3;
+    }
+
+    function updateSlider(){
+      const perView = cardsPerView();
+      const cardWidth = cards[0].getBoundingClientRect().width + 18;
+      const maxIndex = Math.max(0, cards.length - perView);
+      if(currentIndex > maxIndex) currentIndex = 0;
+      track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+    }
+
+    nextBtn.addEventListener('click', ()=>{
+      const perView = cardsPerView();
+      const maxIndex = Math.max(0, cards.length - perView);
+      currentIndex = currentIndex >= maxIndex ? 0 : currentIndex + 1;
+      updateSlider();
+    });
+
+    prevBtn.addEventListener('click', ()=>{
+      const perView = cardsPerView();
+      const maxIndex = Math.max(0, cards.length - perView);
+      currentIndex = currentIndex <= 0 ? maxIndex : currentIndex - 1;
+      updateSlider();
+    });
+
+    setInterval(()=>{
+      const perView = cardsPerView();
+      const maxIndex = Math.max(0, cards.length - perView);
+      currentIndex = currentIndex >= maxIndex ? 0 : currentIndex + 1;
+      updateSlider();
+    }, 4200);
+
+    window.addEventListener('resize', updateSlider);
+    window.addEventListener('load', updateSlider);
+  </script>
+</body>
+</html>
